@@ -7,6 +7,9 @@ I'm a Lead Software Engineer with ten years in development: Go and Python backen
 **Agent tooling and LLM**
 - **[yandex-wordstat-mcp](https://github.com/Rosherh/yandex-wordstat-mcp)**: MCP server for Yandex Wordstat. Query frequencies, regions and dynamics from an AI agent. Go.
 
+**UI kit**
+- **[Stele UI](https://github.com/stele-ui/ui)**: monochrome UI kit for SolidJS and Tailwind CSS v4: 81 components on Kobalte. Docs at [stele-ui.github.io/ui](https://stele-ui.github.io/ui/).
+
 **Sites and tools**
 - **[rosherh.ru](https://rosherh.ru)**: blog, lessons and notes on backend and mobile development, AI and agents; trainers and utilities.
 
