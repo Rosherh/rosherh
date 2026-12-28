@@ -2,8 +2,6 @@
 
 I'm a Lead Software Engineer. Ten years in development: 160+ mobile apps shipped (Car Connect, 1M+ installs on Google Play), 20+ Go and Python services in production, and lately MCP servers and LLM pipelines that run on my own hardware. I write about backend, self-hosting and AI at [rosherh.ru](https://rosherh.ru) and on [vc.ru](https://vc.ru/developer).
 
-Open to remote backend and team lead roles.
-
 ### What I'm building
 
 **Agent tooling and LLM**
