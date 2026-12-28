@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.jpg" alt="rosherh.ru — разработка и ИИ-агенты" width="100%">
+</p>
+
 ### Hey, I'm Anatoly Gorelykh
 
 I'm a Lead Software Engineer with ten years in development: Go and Python backends (20+ services in production), Flutter apps, libraries and SDKs. I built a template factory and configuration pipeline that shipped 160+ niche mobile apps for Android and iOS (Car Connect alone: 1M+ installs on Google Play), an ASO platform that analyzes a million apps a month, and integrations with payment and analytics systems. Lately I work on MCP servers and LLM pipelines that run on my own hardware. I write about backend, self-hosting and AI at [rosherh.ru](https://rosherh.ru) and on [vc.ru](https://vc.ru/developer).
