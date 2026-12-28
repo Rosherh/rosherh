@@ -1,6 +1,6 @@
 ### Hey, I'm Anatoly Gorelykh
 
-I'm a Lead Software Engineer. Ten years in development: 160+ mobile apps shipped (Car Connect, 1M+ installs on Google Play), 20+ Go and Python services in production, and lately MCP servers and LLM pipelines that run on my own hardware. I write about backend, self-hosting and AI at [rosherh.ru](https://rosherh.ru) and on [vc.ru](https://vc.ru/developer).
+I'm a Lead Software Engineer with ten years in development: Go and Python backends (20+ services in production), Flutter apps, libraries and SDKs. I built a template factory and configuration pipeline that shipped 160+ niche mobile apps for Android and iOS (Car Connect alone: 1M+ installs on Google Play), an ASO platform that analyzes a million apps a month, and integrations with payment and analytics systems. Lately I work on MCP servers and LLM pipelines that run on my own hardware. I write about backend, self-hosting and AI at [rosherh.ru](https://rosherh.ru) and on [vc.ru](https://vc.ru/developer).
 
 ### What I'm building
 
