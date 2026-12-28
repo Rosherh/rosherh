@@ -21,6 +21,7 @@ Open to remote backend and team lead roles.
 - [Как дать ИИ-агенту насмотренность по интерфейсам с помощью Open UI](https://vc.ru/ai/3350701-kak-ispolzovat-open-ui-dlya-obucheniya-ii-agentov) <sub>vc.ru</sub>
 - [Qwen4 локально влезает в 18 ГБ памяти, если таблица n-грамм лежит на диске](https://vc.ru/ai/3344887-qwen4-lokalno-trebuet-18-gb-pamyati) <sub>vc.ru</sub>
 - [DeepSeek V4.1 Flash 1214 ускоряет агентов параллельными вызовами](https://vc.ru/ai/3339395-deepseek-v41-flash-uluchshaet-parallelnye-vyzovy-agentov) <sub>vc.ru</sub>
+
 <!-- BLOG-POST-LIST:END -->
 
 More at [rosherh.ru](https://rosherh.ru) and [vc.ru](https://vc.ru/developer).
