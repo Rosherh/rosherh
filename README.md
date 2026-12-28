@@ -30,4 +30,4 @@ Go · Python · Flutter / Dart · PostgreSQL · Redis · MongoDB · Docker · Op
 
 ### Get in touch
 
-[rosherh.ru](https://rosherh.ru) · [X: @dev_rosherh](https://x.com/dev_rosherh) · [Telegram: t.me/rosherh](https://t.me/rosherh) · Dev.Rosherh@yandex.com
+[rosherh.ru](https://rosherh.ru) · [X: @dev_rosherh](https://x.com/dev_rosherh) · [Telegram: t.me/rosherh](https://t.me/rosherh)
