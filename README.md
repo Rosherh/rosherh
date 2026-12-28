@@ -4,6 +4,8 @@ I'm a Lead Software Engineer with ten years in development: Go and Python backen
 
 ### What I'm building
 
+I'm slowly publishing my work as open source. Most of the projects I've built over the years are internal company projects, so the list below covers only a small part of that work and will grow over time.
+
 **Agent tooling and LLM**
 - **[yandex-wordstat-mcp](https://github.com/Rosherh/yandex-wordstat-mcp)**: MCP server for Yandex Wordstat. Query frequencies, regions and dynamics from an AI agent. Go.
 
