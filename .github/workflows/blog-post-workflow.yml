@@ -1,0 +1,59 @@
+name: Latest writing
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily, 05:17 UTC = 09:17 Samara
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-writing
+  cancel-in-progress: false
+
+jobs:
+  update-readme-with-blog:
+    name: Update profile README with latest posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build vc.ru feed
+        run: |
+          python3 .github/scripts/vc_feed.py > vc-feed.xml
+          if git diff --quiet -- vc-feed.xml; then
+            echo "vc-feed.xml unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vc-feed.xml
+          git commit -m "chore: update vc.ru feed"
+          git push
+
+      - name: Resolve feeds
+        id: feeds
+        run: |
+          feeds="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/vc-feed.xml"
+          names="vc.ru"
+          if curl -fsSL --max-time 20 -o /tmp/rosherh-rss.xml https://rosherh.ru/rss.xml 2>/dev/null \
+             && grep -q "<rss" /tmp/rosherh-rss.xml; then
+            feeds="${feeds},https://rosherh.ru/rss.xml"
+            names="${names},rosherh.ru"
+          fi
+          echo "list=${feeds}" >> "$GITHUB_OUTPUT"
+          echo "names=${names}" >> "$GITHUB_OUTPUT"
+
+      - name: Update README with latest posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: ${{ steps.feeds.outputs.list }}
+          feed_names: ${{ steps.feeds.outputs.names }}
+          max_post_count: 6
+          template: "- [$title]($url) <sub>$feedName</sub>$newline"
+          tag_post_pre_newline: true
+          commit_message: "chore: update recent writing"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
