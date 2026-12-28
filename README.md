@@ -8,7 +8,7 @@ I'm a Lead Software Engineer. Ten years in development: 160+ mobile apps shipped
 - **[yandex-wordstat-mcp](https://github.com/Rosherh/yandex-wordstat-mcp)**: MCP server for Yandex Wordstat. Query frequencies, regions and dynamics from an AI agent. Go.
 
 **Sites and tools**
-- **[rosherh.ru](https://rosherh.ru)**: blog and project notes on backend, self-hosting and AI. Astro + SolidJS.
+- **[rosherh.ru](https://rosherh.ru)**: blog, lessons and notes on backend and mobile development, AI and agents; trainers and utilities.
 
 ### Recent writing
 
