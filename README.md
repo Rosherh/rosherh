@@ -22,12 +22,12 @@ I'm slowly publishing my work as open source. Most of the projects I've built ov
 ### Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Как проверить видимость сайта в нейросетях и что влияет на цитирование](https://vc.ru/seo/3357895-kak-proverit-vidimost-sajta-v-nejrosetyah-i-faktory-citirovaniya) <sub>vc.ru</sub>
+- [Claude Opus молча удалил последовательности белков из датасета исследователей](https://vc.ru/ai/3356925-claude-opus-udalil-dannye-iz-datasseta-proteo-r2) <sub>vc.ru</sub>
 - [Rattle и Blood показывают, каким стал язык программирования для ИИ в декабре 2026](https://vc.ru/dev/3355809-yazyki-programmirovaniya-dlya-ii-rattle-i-blood) <sub>vc.ru</sub>
 - [Локальные модели отстают от фронтира на 11 месяцев, и разрыв растёт](https://vc.ru/ai/3357342-lokalnye-modeli-otstayut-ot-frontira) <sub>vc.ru</sub>
 - [GPT-Ada уменьшила смету на железо для Kimi K3.1 Pro на 72%](https://vc.ru/ai/3354728-gpt-ada-snizila-stoimost-zhileza-dlya-kimi-k31-pro) <sub>vc.ru</sub>
 - [Как дать ИИ-агенту насмотренность по интерфейсам с помощью Open UI](https://vc.ru/ai/3350701-kak-ispolzovat-open-ui-dlya-obucheniya-ii-agentov) <sub>vc.ru</sub>
-- [Qwen4 локально влезает в 18 ГБ памяти, если таблица n-грамм лежит на диске](https://vc.ru/ai/3344887-qwen4-lokalno-trebuet-18-gb-pamyati) <sub>vc.ru</sub>
-- [DeepSeek V4.1 Flash 1214 ускоряет агентов параллельными вызовами](https://vc.ru/ai/3339395-deepseek-v41-flash-uluchshaet-parallelnye-vyzovy-agentov) <sub>vc.ru</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
