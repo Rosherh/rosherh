@@ -5,7 +5,21 @@
     <link>https://vc.ru/developer</link>
     <description>Posts by Dev.Rosherh on vc.ru: AI, backend, self-hosting</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:37:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:52:34 +0000</lastBuildDate>
+    <item>
+      <title>Как проверить видимость сайта в нейросетях и что влияет на цитирование</title>
+      <link>https://vc.ru/seo/3357895-kak-proverit-vidimost-sajta-v-nejrosetyah-i-faktory-citirovaniya</link>
+      <guid isPermaLink="true">https://vc.ru/seo/3357895-kak-proverit-vidimost-sajta-v-nejrosetyah-i-faktory-citirovaniya</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:08 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude Opus молча удалил последовательности белков из датасета исследователей</title>
+      <link>https://vc.ru/ai/3356925-claude-opus-udalil-dannye-iz-datasseta-proteo-r2</link>
+      <guid isPermaLink="true">https://vc.ru/ai/3356925-claude-opus-udalil-dannye-iz-datasseta-proteo-r2</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:23 +0000</pubDate>
+      <description></description>
+    </item>
     <item>
       <title>Rattle и Blood показывают, каким стал язык программирования для ИИ в декабре 2026</title>
       <link>https://vc.ru/dev/3355809-yazyki-programmirovaniya-dlya-ii-rattle-i-blood</link>
@@ -74,20 +88,6 @@
       <link>https://vc.ru/developer/3251879-uvolnenie-dzhensena-khuanga-iz-nvidia</link>
       <guid isPermaLink="true">https://vc.ru/developer/3251879-uvolnenie-dzhensena-khuanga-iz-nvidia</guid>
       <pubDate>Thu, 12 Nov 2026 16:17:18 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Модель на 4B делает low-poly ассеты для Godot и отдаёт их файлом GLB</title>
-      <link>https://vc.ru/ai/3247982-neyroset-qwen-4b-generiruet-low-poly-assety-dlya-godot-v-formate-glb</link>
-      <guid isPermaLink="true">https://vc.ru/ai/3247982-neyroset-qwen-4b-generiruet-low-poly-assety-dlya-godot-v-formate-glb</guid>
-      <pubDate>Wed, 11 Nov 2026 07:00:18 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Промпт-инжиниринг, контекст, харнесс. Я веду учёт этих похорон</title>
-      <link>https://vc.ru/dev/3223531-prompt-inzhiniring-i-harness-pohorony-v-it-industrii</link>
-      <guid isPermaLink="true">https://vc.ru/dev/3223531-prompt-inzhiniring-i-harness-pohorony-v-it-industrii</guid>
-      <pubDate>Thu, 29 Oct 2026 23:32:35 +0000</pubDate>
       <description></description>
     </item>
   </channel>
