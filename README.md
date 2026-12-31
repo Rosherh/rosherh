@@ -22,12 +22,12 @@ I'm slowly publishing my work as open source. Most of the projects I've built ov
 ### Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Нейросети уже решают, кого цитировать. Встаёт вопрос — а как туда попасть? Интервью со специалистом по работе с информацией и экспертом по E-ComInt Петром Кутырёвым](https://vc.ru/seo/3365266-neyroseti-i-seo-kak-popast-v-vydachu-yandeksa-i-google) <sub>vc.ru</sub>
+- [Anthropic отключила Claude у SpaceX и Tesla Илона Маска](https://vc.ru/ai/3366107-anthropic-otklyuchila-claude-dlya-spacex-i-tesla-ilona-maska) <sub>vc.ru</sub>
+- [Qwen-Image-3.5 уступила GPT-Image 36 баллов и не открыла веса](https://vc.ru/ai/3365884-qwen-image-3-5-ot-alibaba-vtoroe-mesto-v-arena) <sub>vc.ru</sub>
+- [DNS для YouTube из России отвечает NXDOMAIN от серверов MSK-IX](https://vc.ru/dev/3356926-problemy-s-dns-dlya-youtube-v-rossii) <sub>vc.ru</sub>
 - [Как проверить видимость сайта в нейросетях и что влияет на цитирование](https://vc.ru/seo/3357895-kak-proverit-vidimost-sajta-v-nejrosetyah-i-faktory-citirovaniya) <sub>vc.ru</sub>
 - [Claude Opus молча удалил последовательности белков из датасета исследователей](https://vc.ru/ai/3356925-claude-opus-udalil-dannye-iz-datasseta-proteo-r2) <sub>vc.ru</sub>
-- [Rattle и Blood показывают, каким стал язык программирования для ИИ в декабре 2026](https://vc.ru/dev/3355809-yazyki-programmirovaniya-dlya-ii-rattle-i-blood) <sub>vc.ru</sub>
-- [Локальные модели отстают от фронтира на 11 месяцев, и разрыв растёт](https://vc.ru/ai/3357342-lokalnye-modeli-otstayut-ot-frontira) <sub>vc.ru</sub>
-- [GPT-Ada уменьшила смету на железо для Kimi K3.1 Pro на 72%](https://vc.ru/ai/3354728-gpt-ada-snizila-stoimost-zhileza-dlya-kimi-k31-pro) <sub>vc.ru</sub>
-- [Как дать ИИ-агенту насмотренность по интерфейсам с помощью Open UI](https://vc.ru/ai/3350701-kak-ispolzovat-open-ui-dlya-obucheniya-ii-agentov) <sub>vc.ru</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
