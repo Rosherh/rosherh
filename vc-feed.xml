@@ -5,7 +5,35 @@
     <link>https://vc.ru/developer</link>
     <description>Posts by Dev.Rosherh on vc.ru: AI, backend, self-hosting</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:52:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:08:53 +0000</lastBuildDate>
+    <item>
+      <title>Нейросети уже решают, кого цитировать. Встаёт вопрос — а как туда попасть? Интервью со специалистом по работе с информацией и экспертом по E-ComInt Петром Кутырёвым</title>
+      <link>https://vc.ru/seo/3365266-neyroseti-i-seo-kak-popast-v-vydachu-yandeksa-i-google</link>
+      <guid isPermaLink="true">https://vc.ru/seo/3365266-neyroseti-i-seo-kak-popast-v-vydachu-yandeksa-i-google</guid>
+      <pubDate>Thu, 31 Dec 2026 09:05:14 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Anthropic отключила Claude у SpaceX и Tesla Илона Маска</title>
+      <link>https://vc.ru/ai/3366107-anthropic-otklyuchila-claude-dlya-spacex-i-tesla-ilona-maska</link>
+      <guid isPermaLink="true">https://vc.ru/ai/3366107-anthropic-otklyuchila-claude-dlya-spacex-i-tesla-ilona-maska</guid>
+      <pubDate>Wed, 30 Dec 2026 17:27:03 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen-Image-3.5 уступила GPT-Image 36 баллов и не открыла веса</title>
+      <link>https://vc.ru/ai/3365884-qwen-image-3-5-ot-alibaba-vtoroe-mesto-v-arena</link>
+      <guid isPermaLink="true">https://vc.ru/ai/3365884-qwen-image-3-5-ot-alibaba-vtoroe-mesto-v-arena</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:31 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>DNS для YouTube из России отвечает NXDOMAIN от серверов MSK-IX</title>
+      <link>https://vc.ru/dev/3356926-problemy-s-dns-dlya-youtube-v-rossii</link>
+      <guid isPermaLink="true">https://vc.ru/dev/3356926-problemy-s-dns-dlya-youtube-v-rossii</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:07 +0000</pubDate>
+      <description></description>
+    </item>
     <item>
       <title>Как проверить видимость сайта в нейросетях и что влияет на цитирование</title>
       <link>https://vc.ru/seo/3357895-kak-proverit-vidimost-sajta-v-nejrosetyah-i-faktory-citirovaniya</link>
@@ -42,7 +70,7 @@
       <description></description>
     </item>
     <item>
-      <title>Как дать ИИ-агенту насмотренность по интерфейсам с помощью Open UI</title>
+      <title>Как улучшить дизайн интерфейсов с ИИ на примерах Linear и Fold</title>
       <link>https://vc.ru/ai/3350701-kak-ispolzovat-open-ui-dlya-obucheniya-ii-agentov</link>
       <guid isPermaLink="true">https://vc.ru/ai/3350701-kak-ispolzovat-open-ui-dlya-obucheniya-ii-agentov</guid>
       <pubDate>Thu, 24 Dec 2026 10:22:53 +0000</pubDate>
@@ -60,34 +88,6 @@
       <link>https://vc.ru/ai/3339395-deepseek-v41-flash-uluchshaet-parallelnye-vyzovy-agentov</link>
       <guid isPermaLink="true">https://vc.ru/ai/3339395-deepseek-v41-flash-uluchshaet-parallelnye-vyzovy-agentov</guid>
       <pubDate>Mon, 21 Dec 2026 09:30:48 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Команда Golang потребовала от авторов ИИ-патчей понимать каждую строку</title>
-      <link>https://vc.ru/dev/3335642-komanda-golang-trebuyet-obyasnyat-kodu</link>
-      <guid isPermaLink="true">https://vc.ru/dev/3335642-komanda-golang-trebuyet-obyasnyat-kodu</guid>
-      <pubDate>Sat, 19 Dec 2026 12:12:07 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Карточка приложения в RuStore без возврата на доработку</title>
-      <link>https://vc.ru/dev/3311817-trebovaniya-k-kartochke-prilozheniya-v-rustore</link>
-      <guid isPermaLink="true">https://vc.ru/dev/3311817-trebovaniya-k-kartochke-prilozheniya-v-rustore</guid>
-      <pubDate>Thu, 10 Dec 2026 13:45:43 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Какие навыки будут востребованы к 2030 году по версии World Economic Forum?</title>
-      <link>https://vc.ru/education/3267658-kakie-navyki-budut-vostrebovany-v-budushchem-po-versii-wef</link>
-      <guid isPermaLink="true">https://vc.ru/education/3267658-kakie-navyki-budut-vostrebovany-v-budushchem-po-versii-wef</guid>
-      <pubDate>Tue, 01 Dec 2026 08:53:11 +0000</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>😱 Китайская Медовая ловушка. Хуанга уволили и теперь на него начинается охота.</title>
-      <link>https://vc.ru/developer/3251879-uvolnenie-dzhensena-khuanga-iz-nvidia</link>
-      <guid isPermaLink="true">https://vc.ru/developer/3251879-uvolnenie-dzhensena-khuanga-iz-nvidia</guid>
-      <pubDate>Thu, 12 Nov 2026 16:17:18 +0000</pubDate>
       <description></description>
     </item>
   </channel>
